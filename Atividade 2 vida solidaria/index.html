@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ONG Vida Solidária — Início</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-grid">
+      <a class="brand" href="index.html"><img src="assets/imagens/logo.png" alt="Logotipo ONG Vida Solidária" class="logo"></a>
+
+      <nav class="main-nav" aria-label="Menu principal">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="sr-only">Abrir menu</span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html">Início</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" aria-haspopup="true" aria-expanded="false">Projetos</button>
+            <ul class="sub-menu" role="menu">
+              <li><a href="projetos.html">Projetos</a></li>
+              <li><a href="#relatorios">Relatórios</a></li>
+              <li><a href="#parceiros">Parceiros</a></li>
+            </ul>
+          </li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">ONG Vida Solidária</h1>
+      <p class="lead">Promovendo inclusão, educação e sustentabilidade através do trabalho voluntário.</p>
+      <p><a class="btn primary" href="projetos.html">Conheça nossos projetos</a> <a class="btn outline" href="cadastro.html">Quero ajudar</a></p>
+    </section>
+
+    <section class="destaques" aria-labelledby="destaques-title">
+      <h2 id="destaques-title">Projetos em destaque</h2>
+      <ul class="cards">
+        <li class="card">
+          <img src="assets/imagens/projetos/voluntariado.jpg" alt="Projeto voluntariado">
+          <h3>Programa de Voluntariado</h3>
+          <p>Oportunidades para contribuir com ações locais e projetos comunitários.</p>
+        </li>
+        <li class="card">
+          <img src="assets/imagens/projetos/educacao.jpg" alt="Projeto educação">
+          <h3>Educação para o Futuro</h3>
+          <p>Oficinas e cursos para crianças e jovens.</p>
+        </li>
+        <li class="card">
+          <img src="assets/imagens/projetos/sustentabilidade.jpg" alt="Projeto sustentabilidade">
+          <h3>Sustentabilidade</h3>
+          <p>Projetos de reciclagem, hortas comunitárias e conscientização ambiental.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <address>
+        <strong>Contato:</strong> contato@vidasolidaria.org.br — (11) 99999-9999<br>
+        Rua Exemplo, 123 — Cidade/UF
+      </address>
+      <p class="credit">© 2025 Mateus Henrique Balduino — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

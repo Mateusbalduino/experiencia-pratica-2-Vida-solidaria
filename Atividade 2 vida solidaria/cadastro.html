@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cadastro — ONG Vida Solidária</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-grid">
+      <a href="index.html"><img src="assets/imagens/logo.png" alt="Logo" class="logo"></a>
+      <nav aria-label="Menu principal">
+        <ul class="nav">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <h1>Cadastro — Voluntário / Doador</h1>
+    <form id="form-cadastro" action="#" method="post" novalidate class="form">
+      <fieldset>
+        <legend>Dados pessoais</legend>
+        <label for="nome">Nome completo *</label>
+        <input id="nome" name="nome" type="text" required autocomplete="name" minlength="3">
+
+        <label for="email">E‑mail *</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="cpf">CPF *</label>
+        <input id="cpf" name="cpf" type="text" inputmode="numeric" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" aria-describedby="cpfHelp">
+        <small id="cpfHelp">Formato: 000.000.000-00</small>
+
+        <label for="telefone">Telefone *</label>
+        <input id="telefone" name="telefone" type="tel" inputmode="tel" required pattern="\(\d{2}\) \d{4,5}-\d{4}" aria-describedby="telHelp">
+        <small id="telHelp">Formato: (11) 99999-9999</small>
+
+        <label for="nascimento">Data de nascimento *</label>
+        <input id="nascimento" name="nascimento" type="date" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço</legend>
+        <label for="cep">CEP *</label>
+        <input id="cep" name="cep" type="text" inputmode="numeric" required pattern="\d{5}-\d{3}" aria-describedby="cepHelp">
+        <small id="cepHelp">Formato: 00000-000</small>
+
+        <label for="endereco">Endereço *</label>
+        <input id="endereco" name="endereco" type="text" required>
+
+        <label for="cidade">Cidade *</label>
+        <input id="cidade" name="cidade" type="text" required>
+
+        <label for="estado">Estado *</label>
+        <select id="estado" name="estado" required>
+          <option value="">Selecione</option>
+          <option value="SP">SP</option>
+          <option value="RJ">RJ</option>
+          <option value="MG">MG</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferências</legend>
+        <label for="perfil">Tenho interesse em:</label>
+        <select id="perfil" name="perfil" required>
+          <option value="">Selecione</option>
+          <option value="voluntariado">Voluntariado</option>
+          <option value="doacao">Doação</option>
+          <option value="parceria">Parceria</option>
+        </select>
+
+        <label><input type="checkbox" name="newsletter" value="sim"> Quero receber newsletter</label>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Enviar cadastro</button>
+        <button type="reset" class="btn ghost">Limpar</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p class="credit">© 2025 Mateus Henrique Balduino</p></div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
